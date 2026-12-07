@@ -4,7 +4,7 @@
   "source": "Bank for International Settlements",
   "dataset": "Global Liquidity Indicators",
   "period": "2026-Q2",
-  "updatedAt": "2026-11-30T20:28:19.850066+00:00",
+  "updatedAt": "2026-12-07T20:57:59.527330+00:00",
   "regime": {
     "name": "BROAD LIQUIDITY EXPANSION",
     "description": "Foreign-currency credit is expanding across multiple major funding currencies, indicating broad growth in international credit availability."
@@ -14,27 +14,27 @@
       "label": "US Dollar Credit",
       "scope": "Non-bank borrowers outside the United States",
       "currency": "USD",
-      "amount": 15132723.957,
+      "amount": 15143764.724,
       "period": "2026-Q2",
-      "growth": 8.03,
+      "growth": 8.052,
       "growthPeriod": "2026-Q2"
     },
     "eur": {
       "label": "Euro Credit",
       "scope": "Non-bank borrowers outside the euro area",
       "currency": "EUR",
-      "amount": 5389820.686,
+      "amount": 5395333.807,
       "period": "2026-Q2",
-      "growth": 13.813,
+      "growth": 13.847,
       "growthPeriod": "2026-Q2"
     },
     "jpy": {
       "label": "Yen Credit",
       "scope": "Non-bank borrowers outside Japan",
       "currency": "JPY",
-      "amount": 70013771.723,
+      "amount": 70227963.862,
       "period": "2026-Q2",
-      "growth": 7.116,
+      "growth": 7.224,
       "growthPeriod": "2026-Q2"
     }
   }
